@@ -1,0 +1,27 @@
+body{
+    /* background-color: aqua; */
+    display:grid;
+    grid-template-rows: auto 100px 100px;
+    gap: 20px;
+}
+.header{
+    background-color: red;
+    grid-column: 10px;
+    height: 100px;
+    padding: 20px;
+    text-align: center;
+
+}
+.main{
+    background-color: brown;
+    text-align: center;
+    height: 100px;
+  
+
+}
+.footer{
+    background-color: blue;
+    height: 100px;
+    text-align: center;
+    
+}
