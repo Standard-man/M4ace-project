@@ -3,13 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Flexbox Layout</title>
 </head>
-<body>
-    <header  class="header">header</header>
-<main class="main">main</main>
-<footer class="footer">footer</footer>
+<body style="margin:0; font-family: Arial, sans-serif;">
+
+    <!-- Navbar -->
+    <nav style="display:flex; justify-content:space-between; align-items:center; background:#333; padding:10px 20px; flex-wrap:wrap;">
+        <h2 style="color:white; margin:0;">MySite</h2>
+
+        <div style="display:flex; gap:15px; flex-wrap:wrap;">
+            <a href="#" style="color:white; text-decoration:none;">Home</a>
+            <a href="#" style="color:white; text-decoration:none;">About</a>
+            <a href="#" style="color:white; text-decoration:none;">Services</a>
+            <a href="#" style="color:white; text-decoration:none;">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div style="display:flex; flex-wrap:wrap; padding:20px; gap:20px;">
+
+        <!-- Sidebar -->
+        <div style="flex:1 1 200px; background:#f4f4f4; padding:20px;">
+            <h3>Sidebar</h3>
+            <p>Links and info here</p>
+        </div>
+
+        <!-- Content -->
+        <div style="flex:3 1 400px; background:#ddd; padding:20px;">
+            <h2>Main Content</h2>
+            <p>This layout uses Flexbox. Resize your screen to see responsiveness.</p>
+        </div>
+
+    </div>
+
+    Footer 
+    <footer style="background:#333; color:white; text-align:center; padding:15px;">
+        <p>© 2026 MySite</p>
+    </footer>
 
 </body>
 </html>
